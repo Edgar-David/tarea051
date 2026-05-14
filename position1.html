@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position 1</title>
+    <style>
+        #padre{
+            width:500px;
+            height: 300px;
+            border:2px solid black;
+            margin:200px auto;
+            position: relative;
+        }
+        #hijo1,#hijo2{
+            width:100px;
+            height: 100px;
+        }
+        #hijo1{
+            background-color: blue;
+            position:absolute;            
+            top:50%;
+            left:50%;
+            transform: translate(-50%,-50%);       
+            
+        }
+        #hijo2{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="padre">
+        <div id="hijo1"></div>
+        <div id="hijo2"></div>
+    </div>
+    
+</body>
+</html>

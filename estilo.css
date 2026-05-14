@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+}
+
+#contenedor{
+    width: 90%;
+    margin:auto;
+    border:1px solid gray;
+    padding: 10px;
+}
+#cabecera{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;  
+    align-items: center;
+    height: 100px; 
+    background-color: #F2CF1D;
+    border-bottom: 2px solid grey; 
+    position:fixed;
+    top:0;
+    width:90%;
+    z-index:100;
+}
+#cabecera h1{    
+    font-family: Helvetica;
+    font-style: italic;
+    text-transform: uppercase;    
+}
+
+#menu > ul {
+    display: flex;
+    flex-direction: row;   
+    list-style-type: none;
+    font-size: 10pt;
+    height: 100%;
+}
+#menu a {
+    color: darkslategrey;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px;
+}
+#menu a:hover {
+    background-color: dimgrey;
+    color: white;
+/*     transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: ease ; */
+    transition: all 2s ease;
+}
+#menu a i:hover{
+    transform: rotate(180deg);
+}
+#logo{
+    width:40%;   
+}
+#logo img{
+    width:100%;
+    position:relative;
+    top:0;
+    left:70%;
+    z-index:10;
+}
+#personajes img {       
+    width: 50%;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    opacity: 50%;
+}
+
+#contenido{
+    padding:10px;
+    height: 2300px;
+    margin-top: 100px;
+    position:relative; /*Anclar a yoda al contenido*/
+}
+
+#contenido div{
+    margin:20px;
+}
+#contenido li{
+    margin-left:20px;
+    font-weight: bolder;
+    font-style: italic;
+    margin-bottom:10px ;    
+}
+p{
+    font-weight: 100;
+    text-align: justify;
+}
+h2{
+    text-decoration: underline;
+    margin-bottom: 10px;
+    background-color: black;
+    color:white;
+    padding:10px;
+    position:sticky;
+    top:100px;
+}
+
+
+
